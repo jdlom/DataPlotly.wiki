@@ -32,4 +32,7 @@ Plotly.newPlot('myDiv', [{
 }], layout, config)
 ```
 
+# Ajout custom js
+https://stackoverflow.com/questions/51401903/inject-custom-javascript-callbacks-into-my-plot-ly-code-within-a-jupyter-noteboo
+
 https://plotly.com/javascript/plotlyjs-events/
