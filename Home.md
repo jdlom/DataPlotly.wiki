@@ -31,3 +31,5 @@ Plotly.newPlot('myDiv', [{
   mode: 'markers',
 }], layout, config)
 ```
+
+https://plotly.com/javascript/plotlyjs-events/
